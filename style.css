@@ -1,0 +1,44 @@
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: pink;
+  font-family: Arial, sans-serif;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  margin: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+#yes {
+  background: red;
+  color: white;
+}
+
+#no {
+  background: gray;
+  color: white;
+  position: absolute;
+}
+
+/* text */
+#result {
+  margin-top: 20px;
+  font-size: 32px;
+  color: crimson;
+}
+
+/* image (pehle hide) */
+#loveImg {
+  display: none;
+  margin-top: 20px;
+  width: 250px;
+  border-radius: 15px;
+}
